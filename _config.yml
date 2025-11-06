@@ -1,0 +1,8 @@
+title: Техническое задание - Система КАЦ
+description: Система автоматизации разработки Конъюнктурного Анализа Цен
+theme: jekyll-theme-cayman
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  hard_wrap: false
